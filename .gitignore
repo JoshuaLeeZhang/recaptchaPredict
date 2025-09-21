@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+src/backend/venv/
+src/backend/env/
+src/backend/.venv/
+venv/
+env/
+.venv/
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node.js (frontend)
+src/frontend/node_modules/
+src/frontend/npm-debug.log*
+src/frontend/yarn-debug.log*
+src/frontend/yarn-error.log*
+src/frontend/.npm
+src/frontend/.yarn-integrity
+src/frontend/.pnpm-store/
+src/frontend/.next/
+src/frontend/out/
+src/frontend/.turbo/
+src/frontend/.vercel/
+
+# React build
+src/frontend/build/
+src/frontend/dist/
+
+# Logs
+*.log
+logs/
+
+# Machine Learning models (if large)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+# Uncomment if you want to exclude the model file
+# backend/recaptcha_model.keras
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# Images
+images/
